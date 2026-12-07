@@ -1449,10 +1449,8 @@ function openModuleModal(modId = null) {
     document.getElementById("editStatus").value = m.status;
     document.getElementById("editD0").value = m.d0;
     document.getElementById("editSheetRef").value = m.sheetRef || "";
-    document.getElementById("editTheoryQs").value = (m.theoryQuestions || []).join("
-");
-    document.getElementById("editExerciseQs").value = (m.exerciseQuestions || []).join("
-");
+    document.getElementById("editTheoryQs").value = (m.theoryQuestions || []).join("\n");
+    document.getElementById("editExerciseQs").value = (m.exerciseQuestions || []).join("\n");
     delBtn.style.display = isModuleFrozen(m) ? "none" : "inline-flex";
   } else {
     document.getElementById("modModalTitle").textContent = "Aggiungi Nuovo Modulo";
